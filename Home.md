@@ -31,11 +31,8 @@ A motivação para o desenvolvimento do ParkWise surgiu da observação de proce
 [Tela de Cadastro de Mensalista ]
 <img width="1455" height="645" alt="image" src="https://github.com/user-attachments/assets/c59176f4-5232-4327-a2ab-b363dc82890d" />
 
-
-[Print da Tela de Monitoramento de Vagas]
-*Painel de Monitoramento de Vagas em Tempo Real*
+[Tela de Monitoramento de Vagas]
 <img width="1455" height="645" alt="image" src="https://github.com/user-attachments/assets/4a51486f-1e5d-4bd3-a61b-6c19ab52ad75" />
 
-
-[Print da Tela de Relatórios]
-*Tela de Relatórios Diários para Administradores*
+[Tela de Relatórios]
+<img width="1455" height="645" alt="image" src="https://github.com/user-attachments/assets/d4b52b18-410f-4c7a-a221-a1327e2b3c5a" />
