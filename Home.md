@@ -22,11 +22,20 @@ A motivação para o desenvolvimento do ParkWise surgiu da observação de proce
 [Tela de login]
 <img width="1078" height="588" alt="image" src="https://github.com/user-attachments/assets/9c535d4f-7f2a-4763-8451-814b84e05bb2" />
 
-[Registro de entrada e saida de veiculos]
+[Tela de Registro de entrada e saida de veiculos]
 <img width="1455" height="557" alt="image" src="https://github.com/user-attachments/assets/cc707e2e-937f-43f3-b5bc-f8aabd874fad" />
+
+[Tela de Cadastro de Veículos ]
+<img width="1455" height="645" alt="image" src="https://github.com/user-attachments/assets/b70d934f-8591-46f0-9d5e-ce2f32eda937" />
+
+[Tela de Cadastro de Mensalista ]
+<img width="1455" height="645" alt="image" src="https://github.com/user-attachments/assets/c59176f4-5232-4327-a2ab-b363dc82890d" />
+
 
 [Print da Tela de Monitoramento de Vagas]
 *Painel de Monitoramento de Vagas em Tempo Real*
+<img width="1455" height="645" alt="image" src="https://github.com/user-attachments/assets/4a51486f-1e5d-4bd3-a61b-6c19ab52ad75" />
+
 
 [Print da Tela de Relatórios]
 *Tela de Relatórios Diários para Administradores*
