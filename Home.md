@@ -23,7 +23,7 @@ A motivação para o desenvolvimento do ParkWise surgiu da observação de proce
 <img width="1078" height="588" alt="image" src="https://github.com/user-attachments/assets/9c535d4f-7f2a-4763-8451-814b84e05bb2" />
 
 [Registro de entrada e saida de veiculos]
-<img width="1455" height="828" alt="image" src="https://github.com/user-attachments/assets/6b0b3cb5-ca2f-4688-b09a-cf615544027d" />
+<img width="1455" height="557" alt="image" src="https://github.com/user-attachments/assets/cc707e2e-937f-43f3-b5bc-f8aabd874fad" />
 
 [Print da Tela de Monitoramento de Vagas]
 *Painel de Monitoramento de Vagas em Tempo Real*
