@@ -17,10 +17,13 @@ As principais funcionalidades incluem:
 
 A motivação para o desenvolvimento do ParkWise surgiu da observação de processos manuais em pequenos e médios estacionamentos. A dependência de tickets de papel, anotações manuais e cálculos feitos na hora gera ineficiência, perda de dados e dificuldades na gestão financeira. Nosso objetivo foi aplicar os conceitos de engenharia de software para criar uma solução robusta, intuitiva e escalável que resolvesse esses problemas, oferecendo um controle mais preciso e automatizado.
 
-## Telas do Sistema (Opcional)
+## Telas do Sistema 
 
 [Tela de login]
 <img width="1078" height="588" alt="image" src="https://github.com/user-attachments/assets/9c535d4f-7f2a-4763-8451-814b84e05bb2" />
+
+[Registro de entrada e saida de veiculos]
+<img width="1455" height="828" alt="image" src="https://github.com/user-attachments/assets/6b0b3cb5-ca2f-4688-b09a-cf615544027d" />
 
 [Print da Tela de Monitoramento de Vagas]
 *Painel de Monitoramento de Vagas em Tempo Real*
