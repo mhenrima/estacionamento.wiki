@@ -20,8 +20,7 @@ A motivação para o desenvolvimento do ParkWise surgiu da observação de proce
 ## Telas do Sistema (Opcional)
 
 [Tela de login]
-<img width="2553" height="997" alt="image" src="https://github.com/user-attachments/assets/c342364d-e775-4487-95a2-61f752598377" />
-
+<img width="1078" height="588" alt="image" src="https://github.com/user-attachments/assets/9c535d4f-7f2a-4763-8451-814b84e05bb2" />
 
 [Print da Tela de Monitoramento de Vagas]
 *Painel de Monitoramento de Vagas em Tempo Real*
