@@ -6,9 +6,7 @@ O desenvolvimento do ParkWise seguiu a metodologia ágil **Scrum**. O trabalho f
 
 ## Papéis da Equipe
 
--   **[Nome do Integrante 1]:** [Ex: Scrum Master e Desenvolvedor Backend]
--   **[Nome do Integrante 2]:** [Ex: Product Owner e Desenvolvedor Frontend]
--   **[Nome do Integrante 3]:** [Ex: Tech Lead e Desenvolvedor Full-Stack]
+-   **[Marcelo Henrique Machado]:** [Product Owner, Desenvolvedor]
 
 ## Números do Projeto
 
