@@ -1,10 +1,10 @@
-🚗 ParkSafely - Sistema de Gestão de Estacionamento
+# 🚗 ParkSafely - Sistema de Gestão de Estacionamento
 
-O que é o ParkWise?
+## O que é o ParkWise?
 
 O ParkWise é um sistema de software moderno projetado para a gestão completa de estacionamentos. Desenvolvido como parte da disciplina de Projeto e Desenvolvimento de Software, o sistema oferece uma solução digital e eficiente para substituir o controle manual, que é frequentemente lento e suscetível a erros.
 
-As principais funcionalidades incluem:
+## As principais funcionalidades incluem:
 -   **Autenticação de Usuários:** Controle de acesso com diferentes níveis de permissão (Usuario operador e Administrador).
 -   **Cadastro de Veículos:** Um registro central de todos os veículos autorizados.
 -   **Registro de Entrada e Saída:** Lógica para registrar o fluxo de veículos, calcular o tempo de permanência e o valor a ser pago.
