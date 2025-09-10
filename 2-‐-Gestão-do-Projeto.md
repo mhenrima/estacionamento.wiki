@@ -22,6 +22,6 @@ O desenvolvimento do ParkSafely seguiu a metodologia ágil **Scrum**. O trabalho
 Houve uma evolução natural do backlog. O planejamento inicial foi seguido na sua essência, com algumas histórias sendo refinadas ou re-priorizadas ao longo das sprints conforme o entendimento do produto amadurecia.
 
 ### Backlog Inicial
-<img width="1024" height="648" alt="image" src="https://github.com/user-attachments/assets/7950e90a-0e84-4905-ad6f-4d3710a7ec5f" />
+<img width="850" height="500" alt="image" src="https://github.com/user-attachments/assets/7950e90a-0e84-4905-ad6f-4d3710a7ec5f" />
 ### Backlog Final
 <img width="1024" height="648" alt="image" src="https://github.com/user-attachments/assets/d31deead-50d3-4f60-80cb-655cd4574a4e" />
