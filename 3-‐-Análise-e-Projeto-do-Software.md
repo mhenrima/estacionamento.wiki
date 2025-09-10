@@ -15,7 +15,7 @@ A arquitetura do ParkSafely foi projetada para ser modular e escalável, seguind
     -   **Hooks:** Para gerenciamento de estado e lógica da UI.
 
 ##Diagrama de Arquitetura
-<img width="1024" height="436" alt="image" src="https://github.com/user-attachments/assets/9d383b5d-f765-4cc6-a431-ba7a194f3b88" />
+<img width="850" height="400" alt="image" src="https://github.com/user-attachments/assets/9d383b5d-f765-4cc6-a431-ba7a194f3b88" />
 
 
 ## Projeto de Componentes
