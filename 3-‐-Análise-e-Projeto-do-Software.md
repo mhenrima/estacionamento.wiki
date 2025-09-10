@@ -2,7 +2,7 @@
 
 ## Projeto Arquitetural
 
-A arquitetura do ParkWise foi projetada para ser modular e escalável, seguindo o padrão **Monorepo** para organização do código de dois monólitos (backend e frontend) e uma **Arquitetura em Camadas** (inspirada na Clean Architecture) para o backend.
+A arquitetura do ParkSafely foi projetada para ser modular e escalável, seguindo o padrão **Monorepo** para organização do código de dois monólitos (backend e frontend) e uma **Arquitetura em Camadas** (inspirada na Clean Architecture) para o backend.
 
 -   **Monorepo:** O projeto é contido em um único repositório Git, com duas pastas principais: `parking-lot-api` (backend) e `web` (frontend). Isso simplifica o gerenciamento de dependências e a consistência do desenvolvimento.
 -   **Backend (API):** A API, desenvolvida com Elysia.js,é um monólito e segue uma estrutura em camadas para separar as responsabilidades:
@@ -15,7 +15,7 @@ A arquitetura do ParkWise foi projetada para ser modular e escalável, seguindo 
     -   **Hooks:** Para gerenciamento de estado e lógica da UI.
 
 ##Diagrama de Arquitetura
-<img width="2088" height="436" alt="image" src="https://github.com/user-attachments/assets/9d383b5d-f765-4cc6-a431-ba7a194f3b88" />
+<img width="1024" height="436" alt="image" src="https://github.com/user-attachments/assets/9d383b5d-f765-4cc6-a431-ba7a194f3b88" />
 
 
 ## Projeto de Componentes
