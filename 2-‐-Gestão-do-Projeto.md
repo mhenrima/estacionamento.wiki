@@ -2,7 +2,7 @@
 
 ## Metodologia
 
-O desenvolvimento do ParkWise seguiu a metodologia ágil **Scrum**. O trabalho foi organizado em Sprints de 10 dias, com cerimônias bem definidas para garantir o alinhamento e a entrega contínua de valor. Utilizamos o **Jira Software** como ferramenta central para gerenciamento do backlog, planejamento das sprints e acompanhamento do progresso.
+O desenvolvimento do ParkSafely seguiu a metodologia ágil **Scrum**. O trabalho foi organizado em Sprints de 10 dias, com cerimônias bem definidas para garantir o alinhamento e a entrega contínua de valor. Utilizamos o **Jira Software** como ferramenta central para gerenciamento do backlog, planejamento das sprints e acompanhamento do progresso.
 
 ## Papéis da Equipe
 
