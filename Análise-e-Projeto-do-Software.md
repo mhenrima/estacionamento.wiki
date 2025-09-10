@@ -2,14 +2,14 @@
 
 ## Projeto Arquitetural
 
-A arquitetura do ParkWise foi projetada para ser modular e escalável, seguindo o padrão **Monorepo** para organização do código e uma **Arquitetura em Camadas** (inspirada na Clean Architecture) para o backend.
+A arquitetura do ParkWise foi projetada para ser modular e escalável, seguindo o padrão **Monorepo** para organização do código de dois monólitos (backend e frontend) e uma **Arquitetura em Camadas** (inspirada na Clean Architecture) para o backend.
 
 -   **Monorepo:** O projeto é contido em um único repositório Git, com duas pastas principais: `parking-lot-api` (backend) e `web` (frontend). Isso simplifica o gerenciamento de dependências e a consistência do desenvolvimento.
--   **Backend (API):** A API, desenvolvida com Elysia.js, segue uma estrutura em camadas para separar as responsabilidades:
+-   **Backend (API):** A API, desenvolvida com Elysia.js,é um monólito e segue uma estrutura em camadas para separar as responsabilidades:
     -   **Rotas (Interface Adapters):** Responsáveis por receber as requisições HTTP, validar os dados usando DTOs e chamar os Use Cases.
     -   **Use Cases (Regras de Aplicação):** Orquestram a lógica de negócio principal. Não conhecem detalhes de HTTP ou do banco de dados.
     -   **Schemas (Entidades/Regras de Negócio):** Definem a estrutura dos dados e as relações do banco usando o Drizzle ORM.
--   **Frontend (UI):** A interface, desenvolvida com React e Vite, adota uma **Arquitetura Baseada em Componentes**, dividindo a UI em:
+-   **Frontend (UI):** A interface, desenvolvida com React e Vite, é um monólito e adota uma **Arquitetura Baseada em Componentes**, dividindo a UI em:
     -   **Pages:** Componentes que representam telas inteiras.
     -   **Components:** Componentes reutilizáveis (formulários, listas, etc.).
     -   **Hooks:** Para gerenciamento de estado e lógica da UI.
