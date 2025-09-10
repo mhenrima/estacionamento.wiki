@@ -35,6 +35,9 @@ O sistema é dividido nos seguintes módulos principais:
     -   `MonitoramentoPage`: Exibe o grid visual das vagas.
     -   `RelatorioPage`: Exibe a tabela de dados diários.
 
+Diagrama de classes
+<img width="802" height="1250" alt="image" src="https://github.com/user-attachments/assets/ddf32c2b-31f6-46e5-a066-63c21bbf6568" />
+
 ## Propriedades e Princípios de Projeto
 
 Buscamos aplicar princípios SOLID para manter o código limpo e manutenível.
