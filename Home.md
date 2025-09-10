@@ -35,4 +35,4 @@ A motivação para o desenvolvimento do **ParkSafely** surgiu da observação de
 <img width="890" height="645" alt="Painel visual com o status em tempo real de todas as vagas" src="https://github.com/user-attachments/assets/4a51486f-1e5d-4bd3-a61b-6c19ab52ad75" />
 
 **Tela de Relatórios**
-<img width="890" height="645" alt="Tela administrativa de relatórios com dados de faturamento e movimentação" src="https://github.com/user-attachments/assets/d4b52b18-410f-4c7a-a221-a1327e2b3c5a" />
+<img width="890" height="400" alt="Tela administrativa de relatórios com dados de faturamento e movimentação" src="https://github.com/user-attachments/assets/d4b52b18-410f-4c7a-a221-a1327e2b3c5a" />
