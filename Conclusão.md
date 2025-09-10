@@ -1,27 +1,25 @@
 # Conclusão
 
-O desenvolvimento do projeto Park Safely foi uma jornada prática de grande valor, que permitiu a aplicação e a consolidação de conceitos fundamentais de engenharia de software em um sistema funcional e completo. A seguir, detalhamos os principais aprendizados e desafios encontrados ao longo do ciclo de desenvolvimento.
+O desenvolvimento do projeto Park Safely foi uma experiência prática muito valiosa, onde pude aplicar e ver funcionando os conceitos de engenharia de software que aprendi em aula. A seguir, compartilho os principais aprendizados e as dificuldades que encontrei durante o projeto.
 
-### Lições Aprendidas
+### O que eu aprendi
 
-Em termos de práticas de engenharia de software, o projeto proporcionou os seguintes aprendizados:
+Em termos de práticas de engenharia de software, estas foram minhas maiores lições:
 
-* **O Valor de uma Arquitetura Bem Definida:** A decisão de adotar uma arquitetura em camadas no backend (Rotas → Use Cases → Acesso a Dados) se provou crucial. Essa separação de responsabilidades tornou o código mais limpo, organizado e, principalmente, mais fácil de estender. Adicionar novas funcionalidades complexas, como os relatórios e a gestão de mensalistas, foi um processo muito mais simples, pois a lógica de negócio (`UseCases`) estava isolada das preocupações com o framework web e o banco de dados.
+* **Uma boa arquitetura realmente faz a diferença:** No começo, a arquitetura em camadas do backend parecia um pouco exagerada, mas quando comecei a adicionar funcionalidades novas, como a de relatórios, percebi o quanto ela me ajudou. A lógica de negócio estava toda em um lugar (nas `UseCases`), então eu não precisei mexer em várias partes do sistema para fazer uma alteração. Isso deixou o código muito mais fácil de entender e de trabalhar.
 
-* **A Importância da Gestão de Migrações de Banco de Dados:** A utilização de uma ferramenta como o Drizzle Kit para gerenciar o versionamento do banco de dados é indispensável. Aprendemos da forma prática a importância de planejar as alterações no schema, especialmente ao enfrentar o erro de adicionar uma coluna `NOT NULL` a uma tabela que já continha dados. Isso nos ensinou a diferença entre migrações em ambiente de desenvolvimento e as precauções necessárias em um ambiente com dados reais.
+* **Migrations de banco de dados exigem atenção:** Usar o Drizzle Kit para controlar as versões do banco de dados foi fundamental. Aprendi da forma mais difícil, ao tentar adicionar uma coluna obrigatória em uma tabela que já tinha dados, que é preciso ter muito cuidado com as alterações no banco. Foi um aprendizado importante sobre como as migrações funcionam na prática.
 
-* **Comunicação Frontend-Backend é Cheia de Detalhes:** A configuração da comunicação entre as duas aplicações (Frontend e Backend) vai além de simplesmente chamar um endpoint. Lidar com as políticas de CORS, como o bloqueio de métodos `PATCH` pelo navegador, foi um aprendizado importante sobre como os padrões de segurança da web funcionam na prática.
+* **A comunicação entre Frontend e Backend tem seus truques:** Fazer o "front" conversar com o "back" não é só chamar uma URL. Tive que aprender a configurar o CORS corretamente para permitir diferentes tipos de requisições (como `PATCH`), o que me ensinou bastante sobre como a segurança funciona na web.
 
-* **O Ecossistema de Ferramentas é um Aliado Poderoso:** A configuração e o uso de ferramentas de análise estática (Linters como o ESLint) e de medição de código (`cloc`, `VSCodeCounter`) não são apenas requisitos acadêmicos, mas sim aliados poderosos no dia a dia. Eles ajudam a manter um padrão de qualidade, a identificar problemas de forma proativa e a entender a fundo a estrutura do código que estamos produzindo.
+* **Ferramentas de qualidade de código são úteis de verdade:** Configurar o ESLint e usar ferramentas como o `cloc` me mostrou na prática como manter um padrão de qualidade. No começo parecia só mais uma exigência do trabalho, mas depois percebi que elas realmente ajudam a encontrar problemas e a entender melhor a estrutura do código que eu mesmo escrevi.
 
-### Dificuldades Encontradas
+### Dificuldades que encontrei
 
-O desenvolvimento não foi livre de desafios. As principais dificuldades que enfrentamos e superamos foram:
+O caminho também teve alguns desafios. As principais dificuldades foram:
 
-* **Configuração Inicial do Ambiente Monorepo:** Estabelecer a estrutura inicial do projeto em um monorepo, configurando os `path aliases` (`@/*`) do TypeScript para funcionarem corretamente tanto no backend (Bun) quanto no frontend (Vite), e garantir que o Drizzle ORM se conectasse perfeitamente ao contêiner Docker do PostgreSQL, foram os primeiros grandes obstáculos.
+* **Configuração do Ambiente:** A parte inicial, de fazer todas as peças do projeto conversarem (Bun, Elysia, Vite, Drizzle, Docker), foi o momento mais demorado. Configurar os `path aliases` do TypeScript para funcionarem tanto no backend quanto no frontend, por exemplo, foi um desafio.
 
-* **Complexidade de Queries para Relatórios:** A implementação da tela de relatórios diários exigiu a escrita de queries SQL de agregação (`GROUP BY`, `SUM`, `COUNT`) mais complexas do que as operações de CRUD básicas. Traduzir essa lógica para o Drizzle ORM utilizando a função `sql` foi um desafio técnico interessante.
+* **Escrever Queries Mais Complexas:** Sair do "CRUD" básico e criar as consultas para a tela de relatórios, com `GROUP BY` e `SUM`, exigiu que eu estudasse mais a fundo como o Drizzle ORM funciona para traduzir a lógica que eu queria para o SQL.
 
-* **Gerenciamento de Estado Assíncrono no Frontend:** Garantir que a interface do usuário sempre refletisse o estado mais atual do servidor foi um desafio constante. Um exemplo notável foi o erro `event.currentTarget` se tornando `null` após uma chamada de API `async`, o que nos ensinou a gerenciar referências de elementos em eventos assíncronos no React.
-
-* **Troubleshooting de Ferramentas:** Encontrar a ferramenta de análise de código correta e configurá-la adequadamente (como a jornada pelas extensões de métricas até a configuração do ESLint) consumiu tempo, mas reforçou a importância de entender como o ecossistema de desenvolvimento funciona.
+* **Lidar com o Assincronismo no Frontend:** Houve pequenos bugs no React que me deram um pouco de dor de cabeça, como quando um formulário "sumia" depois de uma chamada de API. Isso me forçou a aprender mais sobre como o React lida com eventos assíncronos e a gerenciar o estado da aplicação de forma mais cuidadosa.
