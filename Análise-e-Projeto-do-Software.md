@@ -46,9 +46,11 @@ Buscamos aplicar princípios SOLID para manter o código limpo e manutenível.
 
 ## Métricas do Código-Fonte
 
-Para o cálculo de métricas, podem ser utilizadas extensões do VS Code como o **SonarLint** para análise em tempo real de complexidade e "code smells", ou ferramentas de linha de comando como o `ts-complexity` para análise de complexidade ciclomática.
+-   **Tamanho:** Utilizei a extensão Vs Code Counter
+    -   Backend (`parking-lot-api`): 1.703 linhas de código (SLOC)
+    -   Frontend (`web`): 5.407 linhas de código (SLOC)
+    -   **Total:** 7.116 linhas de código (SLOC)
 
--   **Tamanho:** [Número de linhas de código (SLOC)]
 -   **Coesão:** [Análise de coesão, ex: LCOM]
 -   **Acoplamento:** [Análise de acoplamento, ex: CBO]
 -   **Complexidade:** [Análise de complexidade ciclomática média]
