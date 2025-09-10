@@ -20,19 +20,19 @@ A motivação para o desenvolvimento do **ParkSafely** surgiu da observação de
 ## Telas do Sistema
 
 **Tela de login**
-<img width="980" height="588" alt="Tela de autenticação do sistema ParkSafely" src="https://github.com/user-attachments/assets/9c535d4f-7f2a-4763-8451-814b84e05bb2" />
+<img width="800" height="40" alt="Tela de autenticação do sistema ParkSafely" src="https://github.com/user-attachments/assets/9c535d4f-7f2a-4763-8451-814b84e05bb2" />
 
 **Tela de Registro de entrada e saída de veículos**
-<img width="1024" height="557" alt="Tela principal de operações de registro de entrada e saída" src="https://github.com/user-attachments/assets/cc707e2e-937f-43f3-b5bc-f8aabd874fad" />
+<img width="800" height="450" alt="Tela principal de operações de registro de entrada e saída" src="https://github.com/user-attachments/assets/cc707e2e-937f-43f3-b5bc-f8aabd874fad" />
 
 **Tela de Cadastro de Veículos**
-<img width="1024" height="645" alt="Tela para cadastro de novos veículos no sistema" src="https://github.com/user-attachments/assets/b70d934f-8591-46f0-9d5e-ce2f32eda937" />
+<img width="800" height="450" alt="Tela para cadastro de novos veículos no sistema" src="https://github.com/user-attachments/assets/b70d934f-8591-46f0-9d5e-ce2f32eda937" />
 
 **Tela de Cadastro de Mensalista**
-<img width="1024" height="645" alt="Tela para cadastro e gestão de clientes mensalistas" src="https://github.com/user-attachments/assets/c59176f4-5232-4327-a2ab-b363dc82890d" />
+<img width="800" height="450" alt="Tela para cadastro e gestão de clientes mensalistas" src="https://github.com/user-attachments/assets/c59176f4-5232-4327-a2ab-b363dc82890d" />
 
 **Tela de Monitoramento de Vagas**
-<img width="890" height="645" alt="Painel visual com o status em tempo real de todas as vagas" src="https://github.com/user-attachments/assets/4a51486f-1e5d-4bd3-a61b-6c19ab52ad75" />
+<img width="800" height="450" alt="Painel visual com o status em tempo real de todas as vagas" src="https://github.com/user-attachments/assets/4a51486f-1e5d-4bd3-a61b-6c19ab52ad75" />
 
 **Tela de Relatórios**
 <img width="800" height="450" alt="Tela administrativa de relatórios com dados de faturamento e movimentação" src="https://github.com/user-attachments/assets/d4b52b18-410f-4c7a-a221-a1327e2b3c5a" />
