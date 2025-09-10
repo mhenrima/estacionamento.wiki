@@ -19,7 +19,7 @@ O desenvolvimento do ParkSafely seguiu a metodologia ágil **Scrum**. O trabalho
 
 ## Discussão sobre Transbordos
 
-O planejamento das sprints foi realizado de forma a garantir que todas as tarefas pudessem ser concluídas dentro do prazo estipulado. Graças a isso e ao bom andamento do desenvolvimento, **não ocorreram transbordos de tarefas** entre as sprints.
+O planejamento das sprints foi realizado de forma a garantir que todas as tarefas pudessem ser concluídas dentro do prazo estipulado. Porém houveram transbordos.
 
 ## Backlog do Sistema
 
