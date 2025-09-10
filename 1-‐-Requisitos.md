@@ -2,7 +2,7 @@
 
 ## Histórias de Usuário
 
-A seguir, a lista das principais histórias de usuário desenvolvidas para o sistema ParkWise.
+A seguir, a lista das principais histórias de usuário desenvolvidas para o sistema ParkSafely.
 
 | História de Usuário                                                                          | Entregue? | Validada na Review? |
 | -------------------------------------------------------------------------------------------- | :-------: | :-----------------: |
