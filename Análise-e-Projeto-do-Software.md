@@ -14,7 +14,9 @@ A arquitetura do ParkWise foi projetada para ser modular e escalável, seguindo 
     -   **Components:** Componentes reutilizáveis (formulários, listas, etc.).
     -   **Hooks:** Para gerenciamento de estado e lógica da UI.
 
-[Inserir Diagrama de Arquitetura aqui. Ferramentas como diagrams.net podem ajudar]
+##Diagrama de Arquitetura
+<img width="2088" height="436" alt="image" src="https://github.com/user-attachments/assets/9d383b5d-f765-4cc6-a431-ba7a194f3b88" />
+
 
 ## Projeto de Componentes
 
@@ -39,15 +41,7 @@ Buscamos aplicar princípios SOLID para manter o código limpo e manutenível.
 
 -   **Princípio da Responsabilidade Única (SRP):** Cada `UseCase` no backend tem uma única responsabilidade. Por exemplo, a `ParkingRecordUseCase` cuida exclusivamente da lógica de registros de estacionamento, enquanto a `ParkingSpotUseCase` cuida da lógica das vagas.
 
-    ```typescript
-    // Exemplo: ParkingRecordUseCase foca apenas em registros
-    export class ParkingRecordUseCase {
-        async createEntry(plate: string) { /*...*/ }
-        async createExit(plate: string) { /*...*/ }
-        // ...
-    }
-    ```
-
+    
 -   **Baixo Acoplamento e Alta Coesão:** As camadas do backend são desacopladas. As Rotas dependem das Use Cases, mas as Use Cases não sabem nada sobre as Rotas. Isso permite que a lógica de negócio seja testada ou reutilizada independentemente da interface (HTTP, neste caso).
 
 ## Métricas do Código-Fonte
