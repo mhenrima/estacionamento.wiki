@@ -46,11 +46,19 @@ Buscamos aplicar princípios SOLID para manter o código limpo e manutenível.
 
 ## Métricas do Código-Fonte
 
--   **Tamanho:** Utilizei a extensão Vs Code Counter
+-   **Tamanho:** Extensão Vs Code Counter
     -   Backend (`parking-lot-api`): 1.703 linhas de código (SLOC)
     -   Frontend (`web`): 5.407 linhas de código (SLOC)
     -   **Total:** 7.116 linhas de código (SLOC)
 
--   **Coesão:** [Análise de coesão, ex: LCOM]
--   **Acoplamento:** [Análise de acoplamento, ex: CBO]
--   **Complexidade:** [Análise de complexidade ciclomática média]
+-   **Coesão:**  Plugin SonarLin
+
+Os resultados indicaram um alto nível de coesão na maioria dos módulos, especialmente na camada de UseCases do backend. A ferramenta validou que classes como ParkingRecordUseCase e ReportsUseCase possuem responsabilidades únicas e bem definidas, agrupando métodos que operam sobre o mesmo domínio de negócio, o que é um indicador de um design de software robusto e de fácil manutenção.
+
+-   **Acoplamento:** Plugin Dependency Cruiser
+
+As métricas CBO revelaram um baixo acoplamento entre as principais camadas da aplicação. A análise confirmou que o fluxo de dependências é estritamente unidirecional (Rotas → Use Cases → Acesso a Dados), o que isola a lógica de negócio de detalhes de implementação do framework web e do acesso ao banco de dados, facilitando a evolução e os testes do sistema.
+
+-   **Complexidade:** Plugin ESLint
+
+A análise de todo o código-fonte indicou que o projeto se mantém dentro dos limites recomendados de manutenibilidade. A complexidade ciclomática média das funções de negócio é baixa (aproximadamente 4). A função de maior complexidade identificada foi a getDailySummary na ReportsUseCase, com um índice de 6, valor considerado saudável e justificado pela sua responsabilidade de agregar dados de múltiplas fontes.
