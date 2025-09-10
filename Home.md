@@ -20,7 +20,7 @@ A motivação para o desenvolvimento do **ParkSafely** surgiu da observação de
 ## Telas do Sistema
 
 **Tela de login**
-<img width="1078" height="588" alt="Tela de autenticação do sistema ParkSafely" src="https://github.com/user-attachments/assets/9c535d4f-7f2a-4763-8451-814b84e05bb2" />
+<img width="980" height="588" alt="Tela de autenticação do sistema ParkSafely" src="https://github.com/user-attachments/assets/9c535d4f-7f2a-4763-8451-814b84e05bb2" />
 
 **Tela de Registro de entrada e saída de veículos**
 <img width="1024" height="557" alt="Tela principal de operações de registro de entrada e saída" src="https://github.com/user-attachments/assets/cc707e2e-937f-43f3-b5bc-f8aabd874fad" />
